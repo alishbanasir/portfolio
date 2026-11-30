@@ -7,10 +7,27 @@
     <link rel="shortcut icon" href="/assests/images/logo3.png" type="image/png">
     <link rel="icon" href="/assests/images/logo3.png" type="image/png">
     <title>About | Alishba Nasir</title>
+  <meta name="description" content="Alishba Nasir - Frontend Engineer & Intelligent Automation Builder. Specialized in Next.js, React, and TypeScript. View projects and get in touch.">
+  <meta name="theme-color" content="#5fa9a8">
+  <link rel="canonical" href="https://alishbanasir-portfolio.vercel.app/about.html">
+  <link rel="apple-touch-icon" href="/assests/images/logo3.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alishba Nasir">
+  <meta property="og:title" content="About | Alishba Nasir">
+  <meta property="og:description" content="Alishba Nasir - Frontend Engineer & Intelligent Automation Builder. Specialized in Next.js, React, and TypeScript. View projects and get in touch.">
+  <meta property="og:url" content="https://alishbanasir-portfolio.vercel.app/about.html">
+  <meta property="og:image" content="https://alishbanasir-portfolio.vercel.app/assests/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About | Alishba Nasir">
+  <meta name="twitter:description" content="Alishba Nasir - Frontend Engineer & Intelligent Automation Builder. Specialized in Next.js, React, and TypeScript. View projects and get in touch.">
+  <meta name="twitter:image" content="https://alishbanasir-portfolio.vercel.app/assests/images/og-image.png">
     <link rel="stylesheet" href="/css/header.css">
     <link rel="stylesheet" href="/css/home.css">
     <link rel="stylesheet" href="/css/footer.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="/css/enhance.css">
     <style>
     /* Floating WhatsApp Button Layout Override */
     .whatsapp-float {
@@ -49,6 +66,7 @@
 </head>
 
 <body>
+  <div class="ax-preloader" aria-hidden="true"><img src="/assests/images/logo3.png" alt=""></div>
 
     <header class="navbar">
         <div class="logo">
@@ -78,19 +96,32 @@
     </header>
 
     <div class="container" style="width: 100%; max-width: 1200px; margin: 0 auto; padding: 20px; overflow-x: hidden;">
+        <div class="ax-about-head" data-aos="fade-up">
+            <span class="ax-badge"><span class="ax-dot"></span>Available for new projects</span>
+            <h1>About <span>Me</span></h1>
+        </div>
         <div class="about-wrapper" style="display: flex; flex-wrap: wrap; gap: 30px; align-items: center; justify-content: center;">
             <div class="about-text" style="flex: 1 1 500px;" data-aos="fade-right">
                 <p>Hi! I'm <strong>Alishba Nasir</strong>, a creative and focused Frontend Developer passionate about crafting beautiful, responsive websites with clean UI and smooth UX. I work extensively with <strong>HTML5</strong>, <strong>CSS3</strong>, <strong>JavaScript</strong>, and <strong>TypeScript</strong>, and I specialize in modern frameworks like <strong>React</strong> and <strong>Next.js</strong>.</p>
                 <p>My goal is to bridge the gap between complex web logic and user-friendly visual interfaces. I approach each project with full dedication, ensuring optimized performance across all viewports and codebases.</p>
+                <div class="ax-facts">
+                    <span class="ax-fact">&#128205; Pakistan &middot; Working remotely</span>
+                    <span class="ax-fact">&#128187; Freelancing since 2024</span>
+                    <span class="ax-fact">&#9889; Replies within a day</span>
+                </div>
+                <div class="hero-buttons ax-about-btns">
+                    <a href="/contact.html" class="btn primary">Let's Work Together</a>
+                    <a href="/assests/images/Alishba_Nasir_Resume.pdf" download class="btn outline">Download CV</a>
+                </div>
             </div>
-            <div class="about-img" style="flex: 0 1 300px; text-align: center;" data-aos="fade-left">
+            <div class="about-img ax-about-photo" style="flex: 0 1 300px; text-align: center;" data-aos="fade-left">
                 <img src="/assests/images/profile.png" alt="Alishba Nasir" onerror="this.src='/assests/images/pro.jpeg'" style="width: 100%; max-width: 300px; border-radius: 50%; object-fit: cover;">
             </div>
         </div>
 
         <div class="skills" style="text-align: left; margin-top: 50px;" data-aos="fade-up">
             <h3 style="text-align: center; color: #5fa9a8; margin-bottom: 25px;">Professional History</h3>
-            <div style="border-left: 3px solid #5fa9a8; padding-left: 20px; margin-bottom: 30px;">
+            <div class="ax-timeline" style="border-left: 3px solid #5fa9a8; padding-left: 20px; margin-bottom: 30px;">
                 <h4 style="color: #468d8c; font-size: 1.3rem; margin-bottom: 5px;">Freelance Frontend Developer</h4>
                 <span style="font-size: 0.9rem; color: #666; font-style: italic;">Self-Employed | 2024 - Present</span>
                 <ul style="margin-top: 10px; padding-left: 20px; line-height: 1.6; color: #555;">
@@ -104,17 +135,17 @@
         <div class="skills" style="text-align: left; margin-top: 40px;" data-aos="fade-up">
             <h3 style="text-align: center; color: #5fa9a8; margin-bottom: 25px;">Education & Certifications</h3>
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
-                <div style="background: #f8f8f8; padding: 20px; border-radius: 8px; border-top: 4px solid #5fa9a8;">
+                <div class="ax-edu" style="background: #f8f8f8; padding: 20px; border-radius: 8px; border-top: 4px solid #5fa9a8;">
                     <h4 style="color: #468d8c; margin-bottom: 5px;">BS Business & IT (BBIT)</h4>
                     <p style="font-size: 0.9rem; color: #555; font-weight: bold;">Virtual University of Pakistan</p>
                     <span style="font-size: 0.85rem; color: #888;">Ongoing | 2025 - 2028</span>
                 </div>
-                <div style="background: #f8f8f8; padding: 20px; border-radius: 8px; border-top: 4px solid #5fa9a8;">
+                <div class="ax-edu" style="background: #f8f8f8; padding: 20px; border-radius: 8px; border-top: 4px solid #5fa9a8;">
                     <h4 style="color: #468d8c; margin-bottom: 5px;">Diploma in Artificial Intelligence</h4>
                     <p style="font-size: 0.9rem; color: #555; font-weight: bold;">Governor Sindh Initiative (GIAIC)</p>
                     <span style="font-size: 0.85rem; color: #888;">GenAI, Web3 & Metaverse Specialization</span>
                 </div>
-                <div style="background: #f8f8f8; padding: 20px; border-radius: 8px; border-top: 4px solid #5fa9a8;">
+                <div class="ax-edu" style="background: #f8f8f8; padding: 20px; border-radius: 8px; border-top: 4px solid #5fa9a8;">
                     <h4 style="color: #468d8c; margin-bottom: 5px;">Web & App Development Certification</h4>
                     <p style="font-size: 0.9rem; color: #555; font-weight: bold;">Saylani Mass IT Training (SMIT)</p>
                     <span style="font-size: 0.85rem; color: #888;">Core Stack Training & Engineering Challenge</span>
@@ -124,7 +155,7 @@
 
         <div class="skills" style="margin-top: 50px; text-align: center;" data-aos="zoom-in">
             <h3>Technical Core Stack</h3>
-            <div style="display: flex; flex-direction: column; gap: 20px; max-width: 800px; margin: 0 auto; text-align: left;">
+            <div class="ax-stack" style="display: flex; flex-direction: column; gap: 20px; max-width: 800px; margin: 0 auto; text-align: left;">
                 <div>
                     <h4 style="color: #468d8c; margin-bottom: 10px;">Frontend Technologies:</h4>
                     <div class="skills-list" style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-start;">
@@ -151,10 +182,16 @@
         </div>
     </div>
 
+    <section class="cta-section" style="padding: 50px 20px; margin-top: 40px;" data-aos="zoom-in">
+        <h2>Like what you see?</h2>
+        <p>Let's build something great for your business together.</p>
+        <a href="/contact.html" class="btn primary">Contact Me</a>
+    </section>
+
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-left">
-                <a href="/"><img src="/assests/images/logo3.png" alt="logo"></a>
+                <a href="https://alishbanasir-portfolio.vercel.app/" class="ax-foot-brand" title="Alishba Nasir — Portfolio"><img src="/assests/images/logo3.png" alt="Alishba Nasir logo"></a>
                 <p>Frontend Developer | Passionate about crafting clean and responsive web interfaces.</p>
             </div>
             <div class="footer-middle">
@@ -172,14 +209,14 @@
                 <br>
                 <p class="email"><img src="/assests/images/email.png" alt=""><a href="mailto:alishbanasir54@gmail.com">alishbanasir54@gmail.com</a></p>
                 <div class="social-icons">
-                    <a href="https://github.com/alishbanasir"><img src="/assests/images/git.png" alt="GitHub"></a>
-                    <a href="https://www.linkedin.com/in/alishba-nasirr/"><img src="/assests/images/linkdin.png" alt="LinkedIn"></a>
-                    <a href="https://www.facebook.com/alishba.nasir.167"><img src="/assests/images/fac.png" alt="Facebook"></a>
+                    <a href="https://github.com/alishbanasir" target="_blank" rel="noopener noreferrer"><img src="/assests/images/git.png" alt="GitHub"></a>
+                    <a href="https://www.linkedin.com/in/alishba-nasirr/" target="_blank" rel="noopener noreferrer"><img src="/assests/images/linkdin.png" alt="LinkedIn"></a>
+                    <a href="https://www.facebook.com/alishba.nasir.167" target="_blank" rel="noopener noreferrer"><img src="/assests/images/fac.png" alt="Facebook"></a>
                 </div>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Alishba Nasir. All rights reserved.</p>
+            <p>&copy; 2026 <a href="https://alishbanasir-portfolio.vercel.app/" class="ax-foot-name">Alishba Nasir</a>. All rights reserved.</p>
         </div>
     </footer>
 
@@ -198,13 +235,13 @@
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script>
         AOS.init({
-          offset: 100,
-          delay: 50,
-          duration: 800,
-          easing: 'ease-in-out',
-          once: true
-        });
+      offset: 40,
+      duration: 600,
+      easing: 'ease-out',
+      once: true
+    });
     </script>
+  <script src="/js/enhance.js"></script>
 </body>
 
 </html>

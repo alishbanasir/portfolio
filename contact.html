@@ -7,10 +7,27 @@
   <link rel="shortcut icon" href="/assests/images/logo3.png" type="image/png">
   <link rel="icon" href="/assests/images/logo3.png" type="image/png">
   <title>Contact | Alishba Nasir</title>
+  <meta name="description" content="Alishba Nasir - Frontend Engineer & Intelligent Automation Builder. Specialized in Next.js, React, and TypeScript. View projects and get in touch.">
+  <meta name="theme-color" content="#5fa9a8">
+  <link rel="canonical" href="https://alishbanasir-portfolio.vercel.app/contact.html">
+  <link rel="apple-touch-icon" href="/assests/images/logo3.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alishba Nasir">
+  <meta property="og:title" content="Contact | Alishba Nasir">
+  <meta property="og:description" content="Alishba Nasir - Frontend Engineer & Intelligent Automation Builder. Specialized in Next.js, React, and TypeScript. View projects and get in touch.">
+  <meta property="og:url" content="https://alishbanasir-portfolio.vercel.app/contact.html">
+  <meta property="og:image" content="https://alishbanasir-portfolio.vercel.app/assests/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact | Alishba Nasir">
+  <meta name="twitter:description" content="Alishba Nasir - Frontend Engineer & Intelligent Automation Builder. Specialized in Next.js, React, and TypeScript. View projects and get in touch.">
+  <meta name="twitter:image" content="https://alishbanasir-portfolio.vercel.app/assests/images/og-image.png">
   <link rel="stylesheet" href="/css/home.css" />
   <link rel="stylesheet" href="/css/header.css">
   <link rel="stylesheet" href="/css/footer.css">
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link rel="stylesheet" href="/css/enhance.css">
   <style>
     /* Floating WhatsApp Button Layout Override */
     .whatsapp-float {
@@ -182,6 +199,7 @@
 </head>
 
 <body>
+  <div class="ax-preloader" aria-hidden="true"><img src="/assests/images/logo3.png" alt=""></div>
 
   <header class="navbar">
     <div class="logo">
@@ -261,7 +279,7 @@
   <footer class="footer">
     <div class="footer-container">
       <div class="footer-left">
-        <a href="/"><img src="/assests/images/logo3.png" alt="logo"></a>
+        <a href="https://alishbanasir-portfolio.vercel.app/" class="ax-foot-brand" title="Alishba Nasir — Portfolio"><img src="/assests/images/logo3.png" alt="Alishba Nasir logo"></a>
         <p>Frontend Developer | Passionate about crafting clean and responsive web interfaces.</p>
       </div>
       <div class="footer-middle">
@@ -279,14 +297,14 @@
         <br>
         <p class="email"><img src="/assests/images/email.png" alt=""><a href="mailto:alishbanasir54@gmail.com">alishbanasir54@gmail.com</a></p>
         <div class="social-icons">
-          <a href="https://github.com/alishbanasir"><img src="/assests/images/git.png" alt="GitHub"></a>
-          <a href="https://www.linkedin.com/in/alishba-nasirr/"><img src="/assests/images/linkdin.png" alt="LinkedIn"></a>
-          <a href="https://www.facebook.com/alishba.nasir.167"><img src="/assests/images/fac.png" alt="Facebook"></a>
+          <a href="https://github.com/alishbanasir" target="_blank" rel="noopener noreferrer"><img src="/assests/images/git.png" alt="GitHub"></a>
+          <a href="https://www.linkedin.com/in/alishba-nasirr/" target="_blank" rel="noopener noreferrer"><img src="/assests/images/linkdin.png" alt="LinkedIn"></a>
+          <a href="https://www.facebook.com/alishba.nasir.167" target="_blank" rel="noopener noreferrer"><img src="/assests/images/fac.png" alt="Facebook"></a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2026 Alishba Nasir. All rights reserved.</p>
+      <p>&copy; 2026 <a href="https://alishbanasir-portfolio.vercel.app/" class="ax-foot-name">Alishba Nasir</a>. All rights reserved.</p>
     </div>
   </footer>
 
@@ -395,14 +413,13 @@
   <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
   <script>
     AOS.init({
-      offset: 120,      // Element screen par aane ke kitne pixel baad animate ho
-      delay: 100,       // Animation shuru hone ka delay (ms me)
-      duration: 800,     // Animation kitni der tak chale (ms me) - 800ms se premium look aata hai
-      easing: 'ease-in-out', // Smooth transition logic
-      once: true,       // Kya animation sirf ek baar chalni chahiye jab user pehli baar scroll kare
-      mirror: false     // Scroll up karte waqt dobara animate na ho
+      offset: 40,
+      duration: 600,
+      easing: 'ease-out',
+      once: true
     });
   </script>
+  <script src="/js/enhance.js"></script>
 </body>
 
 </html>
